@@ -4,11 +4,12 @@
 ## Setup
 // TODO -
 
-## Server Commands
-* [**[Setup]** - Connect("address:port")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#connectaddressport)
+## Setup Commands
+* [**[Setup]** - Connect("address:port")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#connectaddressport)
 * [**[Setup]** - Authenticate("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#authenticateusername-passwd)
-* [**[Setup]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#usesid)
----
+* [**[Setup]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#usesid)
+
+## Server Commands
 * [GlobalMessage("message string")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#globalmessagemessage)
 * [List()](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#list)
 * [Start(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#startsid)
