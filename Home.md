@@ -6,7 +6,7 @@
 
 ## Setup Commands
 * [**[Setup]** - Connect("address:port")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#connectaddressport)
-* [**[Setup]** - Authenticate("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#authenticateusername-passwd)
+* [**[Setup]** - Authenticate("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#authenticateusername-passwd)
 * [**[Setup]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#usesid)
 
 ## Server Commands
