@@ -1,4 +1,4 @@
-** Documentation template **
+**Documentation template**
 ```
 Remarks here
 **Example:**
