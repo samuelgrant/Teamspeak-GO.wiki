@@ -5,13 +5,15 @@
 // TODO -
 
 ## Server Commands
-* **(Setup)** Connect("serveraddress:port")
-* **(Setup)** Server.Authenticate("username", "passwd")
-* Server.GlobalMessage("message string")
-* Server.List()
-* Server.Start(sid)
-* Server.Stop(sid)
-* Server.Use(sid)
+* [**[Setup]** - Connect("address:port")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#connectaddressport)
+* [**[Setup]** - Authenticate("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#authenticateusername-passwd)
+* [**[Seutp]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#usesid)
+---
+* [GlobalMessage("message string")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#globalmessagemessage)
+* [List()](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#list)
+* [Start(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#startsid)
+* [Stop(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#stopsid)
+
 
 ## Permission Commands
 // TODO -
