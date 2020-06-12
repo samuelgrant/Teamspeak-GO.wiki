@@ -7,7 +7,7 @@
 ## Server Commands
 * [**[Setup]** - Connect("address:port")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#connectaddressport)
 * [**[Setup]** - Authenticate("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#authenticateusername-passwd)
-* [**[Seutp]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#usesid)
+* [**[Setup]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#usesid)
 ---
 * [GlobalMessage("message string")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#globalmessagemessage)
 * [List()](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#list)
