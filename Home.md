@@ -10,10 +10,10 @@
 * [**[Setup]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#usesid)
 
 ## Server Commands
-* [GlobalMessage("message string")](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#globalmessagemessage)
-* [List()](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#list)
-* [Start(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#startsid)
-* [Stop(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/_new#stopsid)
+* [GlobalMessage("message string")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#globalmessagemessage)
+* [List()](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#list)
+* [Start(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#startsid)
+* [Stop(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#stopsid)
 
 
 ## Permission Commands
