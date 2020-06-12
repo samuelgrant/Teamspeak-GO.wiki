@@ -1,7 +1,4 @@
-# Server Commands
-// TODO: Simple usage instructions
-
-
+# Setup Commands
 ## Setup Comamnds
 Before you can execute sever query commands you must create a connection and authenticate with your server. Most commands will require you to have selected a virtual server, these commands will have the notation **{requires selected virtual server}**.
 
@@ -99,11 +96,3 @@ type QueryResponse struct {
   Success bool
 }
 ```
----
-
-
-## GlobalMessage("message")
-## List()
-## Start(sid)
-## Stop(sid)
-
