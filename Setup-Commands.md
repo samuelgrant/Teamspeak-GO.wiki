@@ -1,8 +1,8 @@
-Before you can execute sever query commands you must create a connection and authenticate with your server. Most commands will require you to have selected a virtual server, these commands will have the notation **{requires selected virtual server}**.
+Before you can execute sever query commands you must create a connection and login to your server. Most commands will require you to have selected a virtual server, these commands will have the notation **{requires selected virtual server}**.
 
 The following setups should be completed in order:
 1.	Connect
-2.	Authenticate
+2.	Login
 3.	Select a VirtualServer
 
 ### Connect("address:port")
@@ -26,15 +26,15 @@ TSClient, err := Connect(address)
 | Error | Error | |
 ---
 
-### Authenticate("username", "passwd")
-Authenticate to the server using a server query account
+### Login("username", "passwd")
+Login to the server using a server query account
 **Example:**
 
 ```golang
 address = "localhost:10011"
 TSClient, err := Connect(address)
-// Authenticate with the server
-QueryResponse, err := TSClient.Authenticate("username", "password")
+// Login to the server
+QueryResponse, err := TSClient.Login("username", "password")
 if err != nil {
     // Handle an error
 }
@@ -67,7 +67,7 @@ Selects a virtual server. This command can be used to switch servers at any time
 ```golang
 address = "localhost:10011"
 TSClient, err := Connect(address)
-QueryResponse, err := TSClient.Authenticate("username", "password")
+QueryResponse, err := TSClient.Login("username", "password")
 if err != nil {
     // Handle any errors
 }
