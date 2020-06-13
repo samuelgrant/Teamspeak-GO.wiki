@@ -8,7 +8,7 @@ The TS3 Server Query docs can be **[found here](https://lethallhost.com.br/clien
 
 ## Setup Commands
 * [**[Setup]** - Connect("address:port")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#connectaddressport)
-* [**[Setup]** - Authenticate("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#authenticateusername-passwd)
+* [**[Setup]** - Login("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#loginusername-passwd)
 * [**[Setup]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#usesid)
 
 ## Server Commands
