@@ -1,4 +1,3 @@
-# Return Types
 There is a verity of return types. Each function will return the return types that are most appropriate at the time. As well as the [golang error](https://blog.golang.org/error-handling-and-go) type, the library may also return:
 
 ## *QueryResponse
