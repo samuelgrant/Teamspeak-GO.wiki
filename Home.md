@@ -46,3 +46,20 @@ qres, _, err := client.ActiveClients()
 ```
 
 ## Utils
+The following utility functions are provided for your convenience.
+```golang
+// Reverses the Encode function
+func Decode(s string) string {
+	return decoder.Replace(s)
+}
+// Encodes a string so that it is 'Team Speak safe' by escaping punctuation characters (spaces, tabs, backspace, newlines etc).
+func Encode(s string) string {
+	return encoder.Replace(s)
+}
+
+// Returns the value of a key value pair in the format of
+// `key=value`
+func GetVal(s string) string {
+    return strings.Split(s, "=")[1]
+}
+```
