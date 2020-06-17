@@ -14,8 +14,8 @@ Because the Team Speak query uses Telnet data, server queries are transmitted us
 n/a
 
 ### Basic (Setup)
-1. Connect
-2. Login
+1. **[Connect](https://github.com/samuelgrant/Teamspeak-GO/wiki/Connect(ing-to-a-server))**
+2. **[Login](https://github.com/samuelgrant/Teamspeak-GO/wiki/Login)**
 * IsConnected
 * Disconnect
 * Exec (see below) 
