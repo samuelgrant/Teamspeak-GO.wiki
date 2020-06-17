@@ -1,28 +1,24 @@
-# Teamspeak-GO Docs
-[Teamspeak-Go](https://github.com/samuelgrant/Teamspeak-GO) is a simple TeamSpeak 3 Server Query lib written in golang. The library has pre-built commands which are documented below.
+# Teamspeak-GO Guide
+Teamspeak-GO is a simple library is in the early stages of development. The library is intended to be used by GO applications that need to manage a Team Speak server through the query interface.
 
-The TS3 Server Query docs can be **[found here](https://lethallhost.com.br/clientes/TeamSpeak%203%20Server%20Query%20Manual.pdf)**.
+Because the Team Speak query uses Telnet data, server queries are transmitted using plain text and could be vulnerable to snoopers. For security reasons you use this library on the same server as your Team Speak server and keep traffic protected behind a firewall.
 
-## Setup
-// TODO -
+A simple usage guide can be found in the project [read me](https://github.com/samuelgrant/Teamspeak-GO#simple-usage).
 
-## Setup Commands
-* [**[Setup]** - Connect("address:port")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#connectaddressport)
-* [**[Setup]** - Login("username", "passwd")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#loginusername-passwd)
-* [**[Setup]** - Use(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Setup-Commands#usesid)
+## Commands
+**Planned**
 
-## Server Commands
-* [GlobalMessage("message string")](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#globalmessagemessage)
-* [List()](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#list)
-* [Start(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#startsid)
-* [Stop(sid)](https://github.com/samuelgrant/Teamspeak-GO/wiki/Server-Commands#stopsid)
+n/a
+
+### Basic (Setup)
+### Server (Managing Virtual Servers)
+### Channel Groups
+### PrivilegeKeys
+### Server
+### User
 
 
-## Permission Commands
-// TODO -
+### Custom Commands using Exec
 
-## Privilege Keys
-// TODO -
-
-## User Commands
-// TODO - 
+## Return Types
+## Utils
