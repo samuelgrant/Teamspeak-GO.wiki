@@ -16,8 +16,8 @@ n/a
 ### Basic (Setup)
 1. **[Connect](https://github.com/samuelgrant/Teamspeak-GO/wiki/Connect(ing-to-a-server))**
 2. **[Login](https://github.com/samuelgrant/Teamspeak-GO/wiki/Login)**
-* IsConnected
-* Disconnect
+* [IsConnected](https://github.com/samuelgrant/Teamspeak-GO/wiki/IsConnected-(TCP-Connection-to-the-server))
+* [Disconnect](https://github.com/samuelgrant/Teamspeak-GO/wiki/Disconnect(ing-from-a-server))
 * Exec (see below) 
 
 ### Server (Managing Virtual Servers)
