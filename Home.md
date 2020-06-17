@@ -14,11 +14,44 @@ Because the Team Speak query uses Telnet data, server queries are transmitted us
 n/a
 
 ### Basic (Setup)
-### Server (Managing Virtual Servers)
-### Channel Groups
-### PrivilegeKeys
-### Server
-### User
+1. Connect
+2. Login
+* IsConnected
+* Disconnect
+* Exec (see below) 
 
+### Server (Managing Virtual Servers)
+3. Use 
+* GlobalMessage
+* List
+* Start
+* Stop
+
+### Channel Groups
+* ChannelGroups
+* SetChannelGroup
+* ResetChannelGroup
+* ChannelGroupMembers
+* ChannelGroupPole
+
+### Privilege Keys
+* TokensAdd
+* TokensDelete
+* TokensList
+
+### Server Groups
+* ServerGroups
+* ServerGroupAddClient
+* ServerGroupRemoveClient
+* ServerGroupMembers
+* ServerGroupPoke
+
+### User
+* ActiveClients
+* UserFindById
+* UserFindByCustomSearch
+* UserPoke
+* UserDelete
+* UserKickClients
 
 ### Custom Commands using Exec
