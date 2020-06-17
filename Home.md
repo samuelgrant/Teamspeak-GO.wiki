@@ -35,7 +35,7 @@ n/a
 * ChannelGroupPole
 
 ### Privilege Keys
-* TokensAdd
+* [TokensAdd](https://github.com/samuelgrant/Teamspeak-GO/wiki/TokensAdd-(Privilege-Key))
 * [TokensDelete](https://github.com/samuelgrant/Teamspeak-GO/wiki/TokensDelete-(Privilege-Key))
 * [TokensList](https://github.com/samuelgrant/Teamspeak-GO/wiki/Tokenslist-(Avaliable-Privilege-Keys))
 
