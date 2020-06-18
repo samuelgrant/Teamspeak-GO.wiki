@@ -41,10 +41,13 @@ n/a
 
 ### Server Groups
 * ServerGroups
+* [ServerGroupAdd](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupAdd)
 * ServerGroupAddClient
 * ServerGroupRemoveClient
 * ServerGroupMembers
 * ServerGroupPoke
+* [ServerGroupByClientDbId](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupByClientDbId)
+
 
 ### User
 * ActiveClients
