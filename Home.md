@@ -43,6 +43,8 @@ n/a
 * ServerGroups
 * [ServerGroupAdd](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupAdd)
 * ServerGroupAddClient
+* [ServerGroupCopy](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupCopy)
+* [ServerGroupDel](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupDel)
 * ServerGroupRemoveClient
 * ServerGroupMembers
 * ServerGroupPoke
