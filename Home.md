@@ -22,7 +22,7 @@ n/a
 
 ### Server (Managing Virtual Servers)
 * [GlobalMessage](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGlobalMessage)
-* [ServersList](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServersList
+* [ServersList](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServersList)
 * [ServerStart](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerStart)
 * [ServerStop](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerStop)
 
