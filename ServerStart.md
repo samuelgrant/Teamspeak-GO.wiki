@@ -11,12 +11,12 @@ Starts a virtual server making it available for client connections
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *QueryResponse | TeamSpeaks response to the `serverstart sid=%v` server query |
+| *status| Query Response |
 | error | |
 
 ## Example
 ```golang
-res, err := client.Start(sid)
+res, err := client.ServerStart(sid)
 if err != nil || !res.IsSuccess {
   // Handle error or rejected server query 
 }
