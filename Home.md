@@ -21,11 +21,10 @@ n/a
 * Exec (see below) 
 
 ### Server (Managing Virtual Servers)
-3. **[Use](https://github.com/samuelgrant/Teamspeak-GO/wiki/Use-(Select-a-Virtual-Server))**
-* [GlobalMessage](https://github.com/samuelgrant/Teamspeak-GO/wiki/GlobalMessage)
-* [List](https://github.com/samuelgrant/Teamspeak-GO/wiki/List-(Servers))
-* [Start](https://github.com/samuelgrant/Teamspeak-GO/wiki/Start-(a-Virtual-Server))
-* [Stop](https://github.com/samuelgrant/Teamspeak-GO/wiki/Stop-(a-Virtual-Server))
+* [GlobalMessage](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGlobalMessage)
+* [ServersList](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServersList
+* [ServerStart](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerStart)
+* [ServerStop](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerStop)
 
 ### Channel Groups
 * ChannelGroups
