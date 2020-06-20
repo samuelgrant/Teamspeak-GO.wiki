@@ -1,5 +1,5 @@
 ## Remarks
-Send a global message to the [selected server](https://github.com/samuelgrant/Teamspeak-GO/wiki/Use-(Select-a-Virtual-Server))
+Send a global message to the selected server
 
 * **DO NOT: Encode the message string, this is done inside the function**
 
@@ -11,12 +11,12 @@ Send a global message to the [selected server](https://github.com/samuelgrant/Te
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *QueryResponse | TeamSpeaks response to the `globalmessage msg=%v` server query |
+| *status | QueryResponse |
 | error | |
 
 ## Example
 ```golang
-res, err := client.GlobalMessage("Unescaped message string")
+res, err := client.ServerGlobalMessage("Unescaped message string")
 if err != nil || !res.IsSuccess {
   // Handle error or rejected server query 
 }
