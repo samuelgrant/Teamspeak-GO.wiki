@@ -13,12 +13,12 @@ Stops a virtual server
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *QueryResponse | TeamSpeaks response to the `serverstop sid=%v` server query |
+| *status| Query response |
 | error | |
 
 ## Example
 ```golang
-res, err := client.Stop(sid)
+qres, err := client.ServerStop(sid)
 if err != nil || !res.IsSuccess {
   // Handle error or rejected server query 
 }
