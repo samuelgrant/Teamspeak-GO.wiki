@@ -17,7 +17,7 @@ Starts a virtual server making it available for client connections
 ## Example
 ```golang
 res, err := client.ServerStart(sid)
-if err != nil || !res.IsSuccess {
+if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
   
