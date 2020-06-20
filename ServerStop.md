@@ -19,7 +19,7 @@ Stops a virtual server
 ## Example
 ```golang
 qres, err := client.ServerStop(sid)
-if err != nil || !res.IsSuccess {
+if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
   
