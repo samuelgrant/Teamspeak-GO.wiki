@@ -8,7 +8,7 @@ n/a
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *QueryResponse | TeamSpeaks response to the `privilegekeydelete token=%v` server query |
+| *status| Query Response |
 | *[]PrivilegeKey | An array of Privilege Keys (see below) 
 | error | |
 
@@ -25,8 +25,8 @@ type PrivilegeKey struct {
 
 ## Example
 ```golang
-res, privilegeKeys, err := client.Tokenslist()
-if err != nil || !res.IsSuccess {
+res, privilegeKeys, err := client.TokensList()
+if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
   
