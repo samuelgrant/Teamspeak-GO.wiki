@@ -21,7 +21,7 @@ Creates a privilege key
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *status| TeamSpeaks response to the `tokenadd tokentype=0 tokenid1=%v tokenid2=0 tokendescription=%v` server query |
+| *status| Query Response |
 | *PrivilegeKey | The token that was created |
 | error | |
 
