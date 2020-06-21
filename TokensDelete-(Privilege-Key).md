@@ -11,7 +11,7 @@ Delete a privilege key
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *status| TeamSpeaks response to the `privilegekeydelete token=%v` server query |
+| *status| Query Response |
 | error | |
 
 ## Example
