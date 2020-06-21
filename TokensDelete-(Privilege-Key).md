@@ -17,7 +17,7 @@ Delete a privilege key
 ## Example
 ```golang
 res, err := client.TokensDelete(token)
-if err != nil || !res.IsSuccess {
+if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
   
