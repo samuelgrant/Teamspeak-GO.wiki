@@ -12,7 +12,7 @@ Creates a privilege key
 ### Params
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| groupId| int | ID of the server group that will be granted when a user consumes the token |
+| sgid | int | ID of the server group that will be granted when a user consumes the token |
 | description | string | Privilege key description, visible through the server query and TS Client | 
 | customFields | map[string]string | Key value pair for custom fields |
 
@@ -21,7 +21,7 @@ Creates a privilege key
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *QueryResponse | TeamSpeaks response to the `tokenadd tokentype=0 tokenid1=%v tokenid2=0 tokendescription=%v` server query |
+| *status| TeamSpeaks response to the `tokenadd tokentype=0 tokenid1=%v tokenid2=0 tokendescription=%v` server query |
 | *PrivilegeKey | The token that was created |
 | error | |
 
