@@ -28,7 +28,7 @@ Creates a privilege key
 ## Example
 ```golang
 res, err := client.TokensAdd(sgid, "un escaped description", map[string]string{"key": "val"})
-if err != nil || !res.IsSuccess {
+if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
   
