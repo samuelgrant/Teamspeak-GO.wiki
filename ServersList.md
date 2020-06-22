@@ -1,7 +1,6 @@
 ## Remarks
 Provides an array of virtual servers and their basic information
 
-
 ## Signature
 ### Params
 n/a
@@ -28,7 +27,7 @@ type VirtualServer struct {
 
 ## Example
 ```golang
-res, err := client.List()
+qres, err := client.List()
 if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
