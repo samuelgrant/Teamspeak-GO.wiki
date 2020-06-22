@@ -25,10 +25,11 @@ func Encode(s string) string {
 	return encoder.Replace(s)
 }
 
-// Returns the value of a key value pair in the format of
-// `key=value`
-func GetVal(s string) string {
-    return strings.Split(s, "=")[1]
+// URL encodes ' ' and '='. 
+// use this if you generate a URL query string
+// this is done automatically if you call `get()
+func WebEncode(s string) string {
+	return webEncoder.Replace(s)
 }
 
 // Converts int64 to a string
