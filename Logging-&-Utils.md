@@ -10,7 +10,7 @@ The following events are logged, each in their own console colour:
 * Error - Typically used if a function returns an error
 * CmcExec - Logs the date/time and string of every command that is sent to the server
 
-**If logging is disabled**: errors will not be logged to the console. They should still be returned through either the QueryResponse or error variables [see more](https://github.com/samuelgrant/Teamspeak-GO/wiki/Return-Types)
+**If logging is disabled**: errors will not be logged to the console. They should still be returned through either the *status or error variables [see more](https://github.com/samuelgrant/Teamspeak-GO/wiki/Return-Types)
 
 ## Utils
 The following utility functions are provided for your convenience.
@@ -19,7 +19,8 @@ The following utility functions are provided for your convenience.
 func Decode(s string) string {
 	return decoder.Replace(s)
 }
-// Encodes a string so that it is 'Team Speak safe' by escaping punctuation characters (spaces, tabs, backspace, newlines etc).
+// Replaces spaces with '+' - Query paramater values
+// need their spaces replaced with '+'
 func Encode(s string) string {
 	return encoder.Replace(s)
 }
@@ -28,5 +29,10 @@ func Encode(s string) string {
 // `key=value`
 func GetVal(s string) string {
     return strings.Split(s, "=")[1]
+}
+
+// Converts int64 to a string
+func i64tostr(i int64) string {
+	return strconv.FormatInt(i, 10)
 }
 ```
