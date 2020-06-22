@@ -42,13 +42,16 @@ The code below is a basic usage example and assumes you have imported `ts3 "gith
   ts3.LoggingEnabled(true)
 
   // This needs to be done before you can make API calls
-  ts3.ConfigureHttp(apiKey, host+":10080")
+  ts3.ConfigureHttp(apiKey, host)
 
   // The default virtual server is 1
   // Override that at any time using the function below
   ts3.SelectVirtualServer(1)
 
+  // Run a query but discard the results
   ts3.ServerGlobalMessage("Global text message sent to the server")
+
+  // Run a query and handle the results
   qres, servers, err := ts3.ServersList()
   if err != nil || !qres.IsSuccess() {
     // handle error
@@ -63,9 +66,9 @@ n/a
 
 ### Server (Managing Virtual Servers)
 * [GlobalMessage](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGlobalMessage)
-* [ServersList](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServersList)
 * [ServerStart](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerStart)
 * [ServerStop](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerStop)
+* [ServersList](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServersList)
 
 ### Channel Groups
 * ChannelGroups
