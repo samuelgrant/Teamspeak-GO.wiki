@@ -4,9 +4,9 @@ Starts a virtual server making it available for client connections
 
 ## Signature
 ### Params
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| sid  | int  | Server ID for the target virtual server |
+| Name | Type  | Description |
+| ---- | ----- | ----------- |
+| sid  | int64 | Server ID for the target virtual server |
 
 ### Returns
 | Type | Description | 
@@ -16,7 +16,7 @@ Starts a virtual server making it available for client connections
 
 ## Example
 ```golang
-res, err := client.ServerStart(sid)
+qres, err := client.ServerStart(sid)
 if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
