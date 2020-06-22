@@ -8,17 +8,58 @@ Because the Team Speak query uses Telnet data, server queries are transmitted us
 * [Return types](https://github.com/samuelgrant/Teamspeak-GO/wiki/Return-Types)
 * [Logging](https://github.com/samuelgrant/Teamspeak-GO/wiki/Logging-&-Utils#logging) and [Utils](https://github.com/samuelgrant/Teamspeak-GO/wiki/Logging-&-Utils#utils)
 
+## Basic Setup/Usage
+1. Install a Team Speak server version 3.12.0 (or later)
+2. Start the server with HTTP enabled `./ts3server query_protocols=raw,ssh,http,https`, or use Docker
+3. Create an [API key](https://github.com/samuelgrant/Teamspeak-GO#creating-an-api-key)
+
+<details>
+    <summary>Docker Configuration</summary>
+
+```yml
+version: '3'
+services:
+    ts3:
+        image: teamspeak
+        command: ['ts3server', 'query_protocols=raw,ssh,http,https']
+        ports:
+            - 9987:9987/udp
+            - 10011:10011
+            - 30033:30033
+            - 10080:10080
+        environment:
+            TS3SERVER_LICENSE: accept
+```
+
+</details>
+
+The code below is a basic usage example and assumes you have imported `ts3 "github.com/samuelgrant/Teamspeak-GO"`
+```golang
+// These variables should come from environment variables and not be in your source code
+  host, apikey := "localhost:10080": "<api key>"
+
+  // Logging is disabled by default
+  ts3.LoggingEnabled(true)
+
+  // This needs to be done before you can make API calls
+  ts3.ConfigureHttp(apiKey, host+":10080")
+
+  // The default virtual server is 1
+  // Override that at any time using the function below
+  ts3.SelectVirtualServer(1)
+
+  ts3.ServerGlobalMessage("Global text message sent to the server")
+  qres, servers, err := ts3.ServersList()
+  if err != nil || !qres.IsSuccess() {
+    // handle error
+  }
+```
+//TODO: Document `get(path string, isGlobal bool, queries []KeyValue)`
+
 ## Commands
 **Planned**
 
 n/a
-
-### Basic (Setup)
-1. **[Connect](https://github.com/samuelgrant/Teamspeak-GO/wiki/Connect(ing-to-a-server))**
-2. **[Login](https://github.com/samuelgrant/Teamspeak-GO/wiki/Login)**
-* [IsConnected](https://github.com/samuelgrant/Teamspeak-GO/wiki/IsConnected-(TCP-Connection-to-the-server))
-* [Disconnect](https://github.com/samuelgrant/Teamspeak-GO/wiki/Disconnect(ing-from-a-server))
-* Exec (see below) 
 
 ### Server (Managing Virtual Servers)
 * [GlobalMessage](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGlobalMessage)
