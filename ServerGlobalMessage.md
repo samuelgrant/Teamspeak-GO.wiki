@@ -1,7 +1,8 @@
 ## Remarks
 Send a global message to the selected server
 
-* **DO NOT: Encode the message string, this is done inside the function**
+**Notes:**
+1. Do not encode the message string, this is done inside the function
 
 ## Signature
 ### Params
@@ -11,14 +12,13 @@ Send a global message to the selected server
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *status | QueryResponse |
+| *status | Query Response |
 | error | |
 
 ## Example
 ```golang
-res, err := client.ServerGlobalMessage("Unescaped message string")
+qres, err := client.ServerGlobalMessage("Unescaped message string")
 if err != nil || !res.IsSuccess() {
   // Handle error or rejected server query 
 }
-  
 ```
