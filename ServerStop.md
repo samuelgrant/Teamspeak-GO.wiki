@@ -1,19 +1,20 @@
 ## Remarks
 Stops a virtual server
 
-* **Connected clients will be disconnected**
+**Notes:**
+1. Connected clients will be disconnected
 
 
 ## Signature
 ### Params
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| sid  | int  | Server ID for the target virtual server |
+| Name | Type  | Description |
+| ---- | ----- | ----------- |
+| sid  | int64 | Server ID for the target virtual server |
 
 ### Returns
 | Type | Description | 
 | ---- | ----------- |
-| *status| Query response |
+| *status| Query Response |
 | error | |
 
 ## Example
