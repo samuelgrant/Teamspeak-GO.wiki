@@ -72,10 +72,10 @@ n/a
 
 ### Channel Groups
 * [ChannelGroups](https://github.com/samuelgrant/Teamspeak-GO/wiki/ChannelGroups)
-* [SetChannelGroup](https://github.com/samuelgrant/Teamspeak-GO/wiki/SetChannelGroup)
-* [ResetChannelGroup](https://github.com/samuelgrant/Teamspeak-GO/wiki/ResetChannelGroup)
 * [ChannelGroupMembers](https://github.com/samuelgrant/Teamspeak-GO/wiki/ChannelGroupMembers)
 * [ChannelGroupPoke](https://github.com/samuelgrant/Teamspeak-GO/wiki/ChannelGroupPoke)
+* [SetChannelGroup](https://github.com/samuelgrant/Teamspeak-GO/wiki/SetChannelGroup)
+* [ResetChannelGroup](https://github.com/samuelgrant/Teamspeak-GO/wiki/ResetChannelGroup)
 
 ### Privilege Keys
 * [TokensAdd](https://github.com/samuelgrant/Teamspeak-GO/wiki/TokensAdd-(Privilege-Key))
