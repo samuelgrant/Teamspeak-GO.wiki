@@ -25,8 +25,8 @@ type PrivilegeKey struct {
 
 ## Example
 ```golang
-res, privilegeKeys, err := client.TokensList()
-if err != nil || !res.IsSuccess() {
+qres, privilegeKeys, err := client.TokensList()
+if err != nil || !qres.IsSuccess() {
   // Handle error or rejected server query 
 }
   
