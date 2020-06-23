@@ -1,5 +1,5 @@
 ## Remarks
-List the clients/users who belong to a specific channel group in a given channel
+List the clients/users who belong to a specific channel's channel group
 
 ## Signature
 ### Params
