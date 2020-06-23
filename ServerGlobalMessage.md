@@ -18,7 +18,7 @@ Send a global message to the selected server
 ## Example
 ```golang
 qres, err := client.ServerGlobalMessage("Unescaped message string")
-if err != nil || !res.IsSuccess() {
+if err != nil || !qres.IsSuccess() {
   // Handle error or rejected server query 
 }
 ```
