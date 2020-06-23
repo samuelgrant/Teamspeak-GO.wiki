@@ -28,7 +28,7 @@ type VirtualServer struct {
 ## Example
 ```golang
 qres, err := client.List()
-if err != nil || !res.IsSuccess() {
+if err != nil || !qres.IsSuccess() {
   // Handle error or rejected server query 
 }
   
