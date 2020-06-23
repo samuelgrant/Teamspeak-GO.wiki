@@ -97,12 +97,12 @@ n/a
 * [ServerGroupByClientDbId](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupByClientDbId)
 
 ### User
-* ActiveClients
-* UserFindById
-* UserFindByCustomSearch
-* UserPoke
-* UserDelete
-* UserKickClients
+* [ActiveClients](https://github.com/samuelgrant/Teamspeak-GO/wiki/ActiveClients)
+* [UserDelete](https://github.com/samuelgrant/Teamspeak-GO/wiki/UserDelete)
+* [UserFindByDbId](https://github.com/samuelgrant/Teamspeak-GO/wiki/UserFindByDbId)
+* [UserFindByCustomSearch](https://github.com/samuelgrant/Teamspeak-GO/wiki/UserFindByCustomSearch)
+* [UserKickClients](https://github.com/samuelgrant/Teamspeak-GO/wiki/UserKickClients)
+* [UserPoke](https://github.com/samuelgrant/Teamspeak-GO/wiki/UserPoke)
 
 ### func get (Custom Commands)
 **get("path", isGlobal, queries)** is the magic that makes every function in this library work. You can use this function to create your own commands.
