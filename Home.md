@@ -104,4 +104,19 @@ n/a
 * UserDelete
 * UserKickClients
 
-### Custom Commands using Exec
+### func get (Custom Commands)
+**get("path", isGlobal, queries)** is the magic that makes every function in this library work. You can use this function to create your own commands.
+
+**Params**
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| path | string | API URL Path (do not include the base), the path should match a command from [this document](https://github.com/samuelgrant/Teamspeak-GO/blob/master/docs/TeamSpeak%203%20Server%20Query%20Manual.pdf) | 
+| globalCmd| bool | Generally speaking, this value should be false. It should only be sent to true if the command does not get sent to a specific virtual server (example, Serverstart, Serverstop, Serverlist, Serverversion) |
+| Queries | []KeyValue | **OPTIONAL** array of key value pairs that appended to the path as a URL query string. |
+
+**Returns**
+| Type | Description |
+| ---- | ----------- |
+| *status | Query Response |
+| string | string of JSON content that was returned by the API |
+| error | |
