@@ -57,7 +57,7 @@ The code below is a basic usage example and assumes you have imported `ts3 "gith
     // handle error
   }
 ```
-//TODO: Document `get(path string, isGlobal bool, queries []KeyValue)`
+**[Create your own commands by using the get function](https://github.com/samuelgrant/Teamspeak-GO/wiki#func-get-custom-commands)**
 
 ## Commands
 **Planned**
