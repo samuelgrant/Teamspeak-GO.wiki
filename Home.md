@@ -83,16 +83,18 @@ n/a
 * [TokensList](https://github.com/samuelgrant/Teamspeak-GO/wiki/Tokenslist-(Avaliable-Privilege-Keys))
 
 ### Server Groups
-* ServerGroups
+**Manage Server Groups**
+* [ServerGroups](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroups)
 * [ServerGroupAdd](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupAdd)
-* ServerGroupAddClient
 * [ServerGroupCopy](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupCopy)
 * [ServerGroupDel](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupDel)
-* ServerGroupRemoveClient
-* ServerGroupMembers
-* ServerGroupPoke
-* [ServerGroupByClientDbId](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupByClientDbId)
 
+**Manage Memberships**
+* [ServerGroupsAddClient](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupsAddClient)
+* [ServerGroupsRevokeClient](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupsRevokeClient)
+* [ServerGroupMembers](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupMembers)
+* [ServerGroupPoke](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupPoke)
+* [ServerGroupByClientDbId](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServerGroupByClientDbId)
 
 ### User
 * ActiveClients
