@@ -26,7 +26,7 @@ Pokes active clients of all users belonging to a specific server group
 
 ## Example
 ```golang
-qres, err := client.ServerGlobalMessage("Unescaped message string")
+qres, err := client.ServerGlobalMessage(sgid, "Unescaped message string")
 if err != nil {
   // Handle error or rejected server query 
 }
