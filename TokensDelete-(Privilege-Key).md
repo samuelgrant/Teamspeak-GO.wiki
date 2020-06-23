@@ -6,7 +6,7 @@ Delete a privilege key
 ### Params
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| token | string | The privilege key token to be deleted (The same token you would consume in a TS client to gain permissions) |
+| token | string | The privilege key token to be deleted - This is the token you would use in the client |
 
 ### Returns
 | Type | Description | 
@@ -16,8 +16,8 @@ Delete a privilege key
 
 ## Example
 ```golang
-res, err := client.TokensDelete(token)
-if err != nil || !res.IsSuccess() {
+qres, err := client.TokensDelete(token)
+if err != nil || !qres.IsSuccess() {
   // Handle error or rejected server query 
 }
   
