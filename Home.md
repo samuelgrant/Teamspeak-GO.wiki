@@ -71,11 +71,11 @@ n/a
 * [ServersList](https://github.com/samuelgrant/Teamspeak-GO/wiki/ServersList)
 
 ### Channel Groups
-* ChannelGroups
-* SetChannelGroup
-* ResetChannelGroup
-* ChannelGroupMembers
-* ChannelGroupPole
+* [ChannelGroups](https://github.com/samuelgrant/Teamspeak-GO/wiki/ChannelGroups)
+* [SetChannelGroup](https://github.com/samuelgrant/Teamspeak-GO/wiki/SetChannelGroup)
+* [ResetChannelGroup](https://github.com/samuelgrant/Teamspeak-GO/wiki/ResetChannelGroup)
+* [ChannelGroupMembers](https://github.com/samuelgrant/Teamspeak-GO/wiki/ChannelGroupMembers)
+* [ChannelGroupPoke](https://github.com/samuelgrant/Teamspeak-GO/wiki/ChannelGroupPoke)
 
 ### Privilege Keys
 * [TokensAdd](https://github.com/samuelgrant/Teamspeak-GO/wiki/TokensAdd-(Privilege-Key))
