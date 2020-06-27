@@ -3,6 +3,7 @@ Pokes active clients of all users belonging to a specific channel's channel grou
 
 **Notes:**
 1. If a user in the target channel's channel group has four active connections to the server, they will get four pokes
+2. IsSuccess will return true correctly when the status struct has been overridden at the end of this function in versions `>= v1.0.1`
 
 ## Signature
 ### Params
@@ -23,7 +24,6 @@ Pokes active clients of all users belonging to a specific channel's channel grou
    Message string = fmt.Sprintf("%v%% of clients successfully poked (%v failed)", ((attempted-failed)/attempted)*100, failed)
 }
 ```
-**NOTE: qres.IsSuccess() will return false!**
 
 ## Example
 ```golang
