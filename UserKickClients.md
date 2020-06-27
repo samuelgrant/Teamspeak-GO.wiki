@@ -3,6 +3,7 @@ Kicks all connected clients belonging to a user
 
 **Notes:**
 1. Kicks the user from the server
+2. IsSuccess will return true correctly when the status struct has been overridden at the end of this function in versions `>= v1.0.1`
 
 ## Signature
 ### Params
@@ -24,7 +25,6 @@ type status struct {
     Message string = fmt.Sprintf("Failed to kick CLID %v \n%v\n%v", clid, qres1, err)
 }
 ```
-**qres.IsSuccess() Will Return False!**
 
 ## Example
 ```golang
